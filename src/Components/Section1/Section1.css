@@ -1,0 +1,188 @@
+body {
+    margin-top: 90px;
+}
+
+.frame {
+    align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    position: relative;
+    width: 1320px;
+}
+
+.frame .div {
+    align-items: flex-end;
+    align-self: stretch;
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: space-between;
+    position: relative;
+    width: 100%;
+}
+
+.frame .don-t-miss-out-new {
+    color: var(--dark-gray);
+    font-family: "Rubik-SemiBold", Helvetica;
+    font-size: 74px;
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height: 70.3px;
+    margin-top: -1.00px;
+    position: relative;
+    width: 589px;
+}
+
+.frame .button-instance {
+    flex: 0 0 auto !important;
+    left: unset !important;
+    top: unset !important;
+}
+
+.frame .design-component-instance-node {
+    background-color: var(--blue) !important;
+    padding: 8px 32px !important;
+}
+
+.frame .button-2 {
+    color: var(--white) !important;
+}
+
+.frame .div-2 {
+    align-items: flex-start;
+    display: inline-flex;
+    flex: 0 0 auto;
+    gap: 16px;
+    position: relative;
+}
+
+.frame .div-3 {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: relative;
+    width: 318px;
+}
+
+.frame .div-4 {
+    align-items: flex-start;
+    background-color: #fafafa;
+    border-radius: 28px;
+    display: flex;
+    gap: 10px;
+    height: 350px;
+    padding: 8px;
+    position: relative;
+    width: 318px;
+}
+
+.frame .rectangle {
+    align-self: stretch;
+    flex: 1;
+    flex-grow: 1;
+    object-fit: cover;
+    position: relative;
+}
+
+.frame .div-wrapper {
+    align-items: flex-start;
+    background-color: var(--blue);
+    border-radius: 24px 0px 24px 0px;
+    display: inline-flex;
+    gap: 10px;
+    left: 8px;
+    padding: 12px 16px;
+    position: absolute;
+    top: 8px;
+}
+
+.frame .text-wrapper-2 {
+    color: var(--white);
+    font-family: var(--rubik-12px-font-family);
+    font-size: var(--rubik-12px-font-size);
+    font-style: var(--rubik-12px-font-style);
+    font-weight: var(--rubik-12px-font-weight);
+    letter-spacing: var(--rubik-12px-letter-spacing);
+    line-height: var(--rubik-12px-line-height);
+    margin-top: -1.00px;
+    position: relative;
+    white-space: nowrap;
+    width: fit-content;
+}
+
+.frame .div-5 {
+    align-items: flex-start;
+    display: inline-flex;
+    flex: 0 0 auto;
+    flex-direction: column;
+    gap: 16px;
+    position: relative;
+}
+
+.frame .p {
+    color: var(--dark-gray);
+    font-family: var(--rubik-24px-font-family);
+    font-size: var(--rubik-24px-font-size);
+    font-style: var(--rubik-24px-font-style);
+    font-weight: var(--rubik-24px-font-weight);
+    height: 56px;
+    letter-spacing: var(--rubik-24px-letter-spacing);
+    line-height: var(--rubik-24px-line-height);
+    margin-top: -1.00px;
+    position: relative;
+    width: 318px;
+}
+
+.frame .style-layer-wrapper {
+    align-items: flex-start;
+    align-self: stretch;
+    display: flex;
+    flex: 0 0 auto;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+    width: 100%;
+}
+
+.frame .button-wrapper {
+    align-items: center;
+    align-self: stretch;
+    background-color: var(--dark-gray);
+    border-radius: 8px;
+    display: flex;
+    gap: 4px;
+    height: 48px;
+    justify-content: center;
+    padding: 8px 16px;
+    position: relative;
+    width: 100%;
+}
+
+.frame .button-3 {
+    color: transparent;
+    font-family: "Rubik-Medium", Helvetica;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.25px;
+    line-height: normal;
+    position: relative;
+    width: fit-content;
+}
+
+.frame .span {
+    color: #ffffff;
+    letter-spacing: 0.04px;
+}
+
+.frame .text-wrapper-3 {
+    color: #ffa52f;
+    letter-spacing: 0.04px;
+}
+
+.frame .img {
+    align-self: stretch;
+    object-fit: cover;
+    position: relative;
+    width: 302px;
+}

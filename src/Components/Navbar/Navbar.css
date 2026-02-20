@@ -1,0 +1,96 @@
+.contain {
+    width: 80vw;
+    margin: 30px auto 0 auto;
+    /* background-color: var(--navbar-color); */
+
+}
+
+.contain nav {
+
+    /* background-color: var(--navbar-color); */
+    background-color: var(--navbar-color);
+    border-radius:
+        24px;
+    font-family: Rubik;
+    font-size: 16px;
+    font-weight: 600;
+    width: 1320px;
+    height: 96px;
+}
+
+.ndfire {
+    width: 1rem;
+    height: 1rem;
+    margin: 0 0 0 -7px;
+}
+
+.kick {
+    position: absolute;
+    left: 50%;
+    /* Moves the left edge of the element to the horizontal center */
+    top: 50%;
+    /* Moves the top edge of the element to the vertical center */
+    transform: translate(-50%, -50%);
+}
+
+#icon {
+    margin: 0 2rem;
+}
+
+
+
+.circle {
+
+    width: 32px;
+    height: 32px;
+    border-radius: 32px;
+    background-color: var(--cart-color);
+    text-align: center;
+}
+
+.circle p {
+    margin-top: 5px;
+}
+
+#nav-part {
+    display: block;
+    position: absolute;
+    left: 90%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+@media (min-width: 375px) and (max-width: 767px) {
+    .contain {
+        width: auto;
+        margin: 0 auto;
+    }
+
+    .contain nav {
+        width: 358px;
+        height: 52px;
+        border-radius: 12px;
+    }
+
+    #icon {
+        margin: 0 0.5rem;
+    }
+
+
+    #nav-part {
+        display: block;
+        position: absolute;
+        left: 85%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+    }
+}
+
+@media (min-width: 768px) {
+
+    .contain {
+        width: auto;
+        margin: 0 auto;
+    }
+
+}
